@@ -5,16 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MAKITAVERSE SYSTÈME</title>
     <style>
-        body {
+        /* On force le fond à prendre toute la page */
+        html, body {
             background-color: #0a0e27; 
             color: white;
             font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh; /* Force la hauteur totale */
+        }
+
+        body {
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            min-height: 100vh;
-            margin: 0;
             text-align: center;
             overflow-x: hidden;
         }
@@ -47,7 +52,6 @@
             display: inline-block;
         }
 
-        /* La section des services */
         .services-section {
             width: 90%;
             max-width: 800px;
@@ -102,7 +106,6 @@
         <a href="inscription.html" class="btn">S'inscrire</a>
     </div>
 
-    <!-- NOUVELLE SECTION SERVICES -->
     <div class="services-section">
         <h2 class="services-title">Nos Solutions Entreprises</h2>
         <div class="services-grid">
